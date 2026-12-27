@@ -6,7 +6,7 @@
 canvas{width:min(90%,calc((100dvh - 166px)*var(--ratio,.9)),1080px);aspect-ratio:var(--ratio,.9);box-shadow:0 9px 32px #20243725;touch-action:none;cursor:grab}
 aside{width:365px;border-left:1px solid var(--line);overflow:auto}nav{background:white;position:sticky;top:0;z-index:1;padding:0 20px;border-bottom:1px solid var(--line)}nav button{border:0;border-radius:0;padding:18px 0;color:#848896;border-bottom:2px solid transparent}nav button.active{color:var(--blue);border-color:currentColor}.row>*,nav button,label>*{flex:1;min-width:0}section{padding:20px 23px;border-bottom:1px solid var(--line);display:grid;gap:13px;grid-template-columns:minmax(0,1fr)}b{font-size:16px}label{font-size:13px;font-weight:550}input[type=range]{padding:0;accent-color:var(--blue)}output{flex:0 0 33px;text-align:right;color:#717888}input[type=color]{padding:0;border:none;width:26px;height:26px;flex:none;background:transparent}::-webkit-color-swatch{border-radius:5px;border:1px solid #0002}::-webkit-color-swatch-wrapper{padding:0}.color{border:1px solid var(--line);padding:6px;border-radius:8px;gap:4px}.color input[type=text]{padding:3px;border:none;width:65px;font:12px monospace}textarea{resize:vertical;width:100%}input:focus,textarea:focus{outline:2px solid #265aff55}.sel{color:var(--blue);background:#eef3ff;border-color:#99afff}.entry{display:flex;gap:6px}.entry button:first-child{flex:1;min-width:0;justify-content:start}.entry span{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.entry em{font:12px monospace;color:#80899c}.sw{height:29px;border-radius:20px;border:1px solid #0002}#msg{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#20232f;color:white;border-radius:24px;padding:12px 18px;pointer-events:none;white-space:nowrap}#msg:empty{display:none}
 @media(max-width:760px){header{height:56px;padding:0 12px;gap:6px;position:sticky;top:0;background:white;z-index:3}header small{display:none}strong{font-size:21px}.blue{padding:10px 12px}main{display:block;height:auto}article{padding:14px 0 10px;gap:9px;position:sticky;top:56px;z-index:2}canvas{width:min(94%,calc(46dvh * var(--ratio,.9)))}aside{width:100%;border:none;overflow:visible}nav{top:calc(46.67dvh + 106px)}nav button{padding:12px 0}section{padding:16px}textarea,input:not([type=range]){font-size:16px}nav{position:static}}
-nav{gap:0;padding:0 10px}nav button{white-space:nowrap}#tone,#num{padding:9px 5px}#prompt{margin-top:10px}output{flex-basis:47px}.fxgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.fxpreset{text-align:left;justify-content:flex-start;align-items:stretch;padding:8px;gap:7px;min-height:60px}.fxpreset .fxsw{display:block;width:9px;flex:none;border-radius:5px}.fxpreset strong{display:block;font:700 13px Pretendard,system-ui,sans-serif;letter-spacing:-.035em;margin:0 0 3px}.fxpreset small{font-size:10px;line-height:1.3;display:block;white-space:normal;font-weight:400}.fxcontrol{gap:6px}.fxcontrol span{flex:0 0 82px}.fxcontrol output{flex:0 0 47px;font-variant-numeric:tabular-nums}nav button{font-size:13px}canvas.transparent{background-color:#fff;background-image:conic-gradient(#dfe1e6 25%,#fff 0 50%,#dfe1e6 0 75%,#fff 0);background-size:16px 16px}.transparent-toggle{justify-content:flex-start;gap:8px}.transparent-toggle input{flex:none;width:16px;height:16px;accent-color:var(--blue)}.sticker-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;max-height:240px;overflow:auto}.sticker-item{display:flex;flex-direction:column;gap:4px;padding:6px;min-width:0}.sticker-item img{width:100%;height:54px;object-fit:contain;background-color:#fff;background-image:conic-gradient(#e5e6e9 25%,#fff 0 50%,#e5e6e9 0 75%,#fff 0);background-size:12px 12px;border-radius:4px}.sticker-item span{font-size:11px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;max-width:100%}.sticker-color span{flex:1}.sticker-color input[type=text]{flex:0 0 85px;font:12px monospace}.sticker-color input[type=color]{width:32px;height:32px}nav{padding:0 6px}nav button{font-size:12px}@media(max-width:380px){nav button{font-size:11px}}</style>
+nav{gap:0;padding:0 10px}nav button{white-space:nowrap}#tone,#num{padding:9px 5px}#prompt{margin-top:10px}output{flex-basis:47px}.fxgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.fxpreset{text-align:left;justify-content:flex-start;align-items:stretch;padding:8px;gap:7px;min-height:60px}.fxpreset .fxsw{display:block;width:9px;flex:none;border-radius:5px}.fxpreset strong{display:block;font:700 13px Pretendard,system-ui,sans-serif;letter-spacing:-.035em;margin:0 0 3px}.fxpreset small{font-size:10px;line-height:1.3;display:block;white-space:normal;font-weight:400}.fxcontrol{gap:6px}.fxcontrol span{flex:0 0 82px}.fxcontrol output{flex:0 0 47px;font-variant-numeric:tabular-nums}nav button{font-size:13px}canvas.transparent{background-color:#fff;background-image:conic-gradient(#dfe1e6 25%,#fff 0 50%,#dfe1e6 0 75%,#fff 0);background-size:16px 16px}.transparent-toggle{justify-content:flex-start;gap:8px}.transparent-toggle input{flex:none;width:16px;height:16px;accent-color:var(--blue)}.sticker-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;max-height:240px;overflow:auto}.sticker-item{display:flex;flex-direction:column;gap:4px;padding:6px;min-width:0}.sticker-item img{width:100%;height:54px;object-fit:contain;background-color:#fff;background-image:conic-gradient(#e5e6e9 25%,#fff 0 50%,#e5e6e9 0 75%,#fff 0);background-size:12px 12px;border-radius:4px}.sticker-item span{font-size:11px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;max-width:100%}.sticker-color span{flex:1}.sticker-color input[type=text]{flex:0 0 85px;font:12px monospace}.sticker-color input[type=color]{width:32px;height:32px}nav{padding:0 6px}nav button{font-size:12px}@media(max-width:380px){nav button{font-size:11px}}.danger{color:#b42338;border-color:#ffd7dd;background:#fff7f8}.danger:hover:not(:disabled){background:#ffe4e8;color:#b42338}</style>
 <header><svg width="34" height="32" viewBox="0 0 34 32"><path fill="#92b2ff" d="M13 9H26Q34 9 34 17T30 25L32 31 23 27H13Z"/><path fill="#265aff" d="M10 1H16A10 10 0 0 1 16 21H11L1 26 4 19A10 10 0 0 1 10 1"/><path stroke="white" stroke-width="3" d="M7 11h3m5 0h3"/></svg><strong>PairTalk</strong><small id="status"></small><button class="push" id="undo" aria-label="실행 취소" title="실행 취소">↶</button><button id="redo" aria-label="다시 실행" title="다시 실행">↷</button><button class="blue" id="save"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 18 18"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg>PNG 저장</button></header>
 <main><article><canvas id="c" width="1080" height="1200"></canvas><small><span id="sizeInfo"></span> · 드래그로 이동</small></article><aside><nav><button>디자인</button><button>사진</button><button>말풍선</button><button>OOC</button><button>후보정</button><button>스티커</button></nav><div id="panel"></div></aside></main><input type="file" hidden id="file" accept="image/*"><input type="file" hidden id="stickerFile" multiple accept="image/*"><div id="msg" role="status"></div>
 <script>
@@ -86,17 +86,44 @@ function effectsUI(){
 
 const canvasFormats={
  original:{name:'기존 포스터 · 9:10',w:3240,h:3600,pw:1080,ph:1200,font:1,photoW:1,photoH:1},
- header:{name:'트위터 헤더 · 3:1',w:1500,h:500,pw:1080,ph:360,font:.57,titleFont:.48,photoW:.53,photoH:.35},
+ header:{name:'트위터 헤더 · 3:1',w:1500,h:500,pw:1500,ph:500,font:.57,titleFont:.48,photoW:.53,photoH:.35},
  portrait:{name:'세로형 · 9:16',w:2160,h:3840,pw:810,ph:1440,font:1,photoW:1,photoH:1.4},
  social:{name:'세로 포스터 · 4:5',w:2160,h:2700,pw:960,ph:1200,font:1,photoW:1,photoH:1.1},
  banner:{name:'세로 배너 · 1:3',w:500,h:1500,pw:600,ph:1800,font:1,photoW:1,photoH:1.85}
 }
 const currentFormat=()=>canvasFormats[s.format]||canvasFormats.original
+function exportDimensions(){
+ const f=currentFormat(),scale=s.format==='header'&&[1,2,3].includes(+s.headerScale)?+s.headerScale:1
+ return {w:f.w*scale,h:f.h*scale}
+}
+const photoRasterCache=[{},{}]
+function photoCrop(im,p,w,h){
+ const zoom=Math.max(1,(+p.z||100)/100),scale=Math.max(w/im.naturalWidth,h/im.naturalHeight)*zoom
+ const sw=Math.min(im.naturalWidth,w/scale),sh=Math.min(im.naturalHeight,h/scale)
+ return {sx:clamp((im.naturalWidth-sw)*(1-(+p.x||0))/2,0,im.naturalWidth-sw),sy:clamp((im.naturalHeight-sh)*(1-(+p.y||0))/2,0,im.naturalHeight-sh),sw,sh,dx:(im.naturalWidth*scale-w)/2,dy:(im.naturalHeight*scale-h)/2}
+}
+// Resample only the visible crop at the final raster resolution.
+// Separate preview/export caches avoid doing this work on every bubble drag.
+function paintPhoto(g,im,p,i,x,y,w,h,k,out,rect){
+ const {sx,sy,sw,sh}=rect
+ g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high'
+ if(out===c&&drag?.moved&&drag.sticker===undefined&&drag.i<0&&drag.j===i){
+  g.drawImage(im,sx,sy,sw,sh,x,y,w,h);return
+ }
+ const px=Math.round(x*k),py=Math.round(y*k),tw=Math.max(1,Math.round((x+w)*k)-px),th=Math.max(1,Math.round((y+h)*k)-py),key=[sx,sy,sw,sh,tw,th].join('|'),slot=out===c?'preview':'export'
+ let memo=photoRasterCache[i][slot]
+ if(!memo||memo.src!==p.src||memo.key!==key){
+  const cv=makeCanvas(tw,th),cg=cv.getContext('2d');cg.imageSmoothingEnabled=true;cg.imageSmoothingQuality='high';cg.drawImage(im,sx,sy,sw,sh,0,0,tw,th)
+  memo={src:p.src,key,canvas:cv};photoRasterCache[i][slot]=memo
+ }
+ // Draw at integer backing pixels to avoid blurring the already-resampled image.
+ g.save();g.setTransform(1,0,0,1,0,0);g.drawImage(memo.canvas,px,py);g.restore()
+}
 function syncCanvas(){
  const f=currentFormat()
  if(c.width!==f.pw||c.height!==f.ph){c.width=f.pw;c.height=f.ph}
  c.style.setProperty('--ratio',f.w/f.h);c.classList.toggle('transparent',s.transparent)
- $('sizeInfo').textContent=f.w+' × '+f.h+' px'
+ const exp=exportDimensions();$('sizeInfo').textContent=exp.w+' × '+exp.h+' px'
 }
 // Sticker layers retain their uploaded source and non-destructive editing settings.
 let stickerIndex=-1,stickerBoxes=[],stickerCache=new Map()
@@ -124,7 +151,7 @@ function trimSticker(cv){
 }
 function removeStickerBackground(im,q){
  const scale=Math.min(1,1800/Math.max(im.naturalWidth,im.naturalHeight)),cv=makeCanvas(im.naturalWidth*scale,im.naturalHeight*scale),ctx=cv.getContext('2d',{willReadFrequently:true}),W=cv.width,H=cv.height,N=W*H
- ctx.drawImage(im,0,0,W,H)
+ ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(im,0,0,W,H)
  if(q.mode==='none')return trimSticker(cv)
  let data=ctx.getImageData(0,0,W,H),d=data.data,dist=new Uint8Array(N),[r,g,b]=hexRGB(q.key),limit=Math.min(255,q.tolerance+q.feather)
  for(let i=0,a=0;i<N;i++,a+=4)dist[i]=d[a+3]===0?0:Math.max(Math.abs(r-d[a]),Math.abs(g-d[a+1]),Math.abs(b-d[a+2]))
@@ -158,14 +185,14 @@ function makeStickerOutline(cut,q,quality){
  let longest=Math.min(2048,Math.max(72,Math.round(q.size*quality))),ppu=longest/q.size,scale=longest/Math.max(cut.width,cut.height)
  let iw=Math.max(1,Math.round(cut.width*scale)),ih=Math.max(1,Math.round(cut.height*scale)),radius=q.stroke*ppu,pad=Math.ceil(radius+2)
  let cv=makeCanvas(iw+pad*2,ih+pad*2),ctx=cv.getContext('2d',{willReadFrequently:true}),W=cv.width,H=cv.height
- ctx.drawImage(cut,pad,pad,iw,ih)
+ ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(cut,pad,pad,iw,ih)
  let im=ctx.getImageData(0,0,W,H),d=im.data,field=new Float32Array(W*H),n=Math.max(W,H),f=new Float64Array(n),line=new Float64Array(n),v=new Int32Array(n),z=new Float64Array(n+1)
  for(let i=0;i<field.length;i++)field[i]=d[i*4+3]>=24?0:1e9
  for(let y=0;y<H;y++){let start=y*W;for(let x=0;x<W;x++)f[x]=field[start+x];distanceLine(f,line,W,v,z);for(let x=0;x<W;x++)field[start+x]=line[x]}
  for(let x=0;x<W;x++){for(let y=0;y<H;y++)f[y]=field[y*W+x];distanceLine(f,line,H,v,z);for(let y=0;y<H;y++)field[y*W+x]=line[y]}
  const [r,g,b]=hexRGB(q.strokeColor)
  for(let i=0,a=0;i<field.length;i++,a+=4){d[a]=r;d[a+1]=g;d[a+2]=b;d[a+3]=Math.round(clamp(radius+.5-Math.sqrt(field[i]),0,1)*255)}
- ctx.putImageData(im,0,0);ctx.drawImage(cut,pad,pad,iw,ih)
+ ctx.putImageData(im,0,0);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(cut,pad,pad,iw,ih)
  return {canvas:cv,w:W/ppu,h:H/ppu}
 }
 function stickerGraphic(q,quality=1){
@@ -186,7 +213,7 @@ function drawStickers(g,out,fmt,ys,k){
  for(let i=0;i<s.stickers.length;i++){
   let q=s.stickers[i],graphic=stickerGraphic(q,quality);if(!graphic)continue
   let w=graphic.w*fmt.font,h=graphic.h*fmt.font,angle=q.angle*Math.PI/180
-  g.save();g.translate(q.x,q.y*ys);g.rotate(angle);g.scale(q.flip?-1:1,1);g.globalAlpha=q.opacity/100;g.imageSmoothingEnabled=true;g.drawImage(graphic.canvas,-w/2,-h/2,w,h);g.restore()
+  g.save();g.translate(q.x,q.y*ys);g.rotate(angle);g.scale(q.flip?-1:1,1);g.globalAlpha=q.opacity/100;g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';g.drawImage(graphic.canvas,-w/2,-h/2,w,h);g.restore()
   if(out===c)stickerBoxes.push({index:i,x:q.x,y:q.y,w,h,ys,angle,graphic,flip:q.flip})
  }
  // Limit cache memory while allowing a later undo to regenerate removed layers.
@@ -258,7 +285,7 @@ let stickerRedraw=0
 function queueStickerRedraw(){if(!stickerRedraw)stickerRedraw=requestAnimationFrame(()=>{stickerRedraw=0;change()})}
 function flushStickerRedraw(){if(stickerRedraw){cancelAnimationFrame(stickerRedraw);stickerRedraw=0;change()}}
 
-const initial=()=>({format:'original',transparent:false,stickersFx:true,stickers:[],fx:effectDefaults(),title:'',bg:'#0c0e13',ink:'#ffffff',tf:0,ts:112,tl:-4.5,bf:0,bs:32,bl:-4.5,fill:'#197aff',txt:'#ffffff',fill2:'#f1f2f6',txt2:'#11131a',w:276,h:696,gap:30,offset:118,pics:[0,1].map(()=>({src:'',z:100,x:0,y:0})),list:[['둘이 왜 사귐?',198,342],['내 말이 ㅋㅋㅋ',890,467],['진짜 안 어울린다…',219,718],['근데 또 붙어있네',857,873],['헤어져 제발',285,991],['그래서 결혼은 언제라고?',727,1103]].map(([t,x,y],i)=>({t,x,y,r:i%2}))})
+const initial=()=>({format:'original',headerScale:1,transparent:false,stickersFx:true,stickers:[],fx:effectDefaults(),title:'',bg:'#0c0e13',ink:'#ffffff',tf:0,ts:112,tl:-4.5,bf:0,bs:32,bl:-4.5,fill:'#197aff',txt:'#ffffff',fill2:'#f1f2f6',txt2:'#11131a',w:276,h:696,gap:30,offset:118,pics:[0,1].map(()=>({src:'',z:100,x:0,y:0})),list:[['둘이 왜 사귐?',198,342],['내 말이 ㅋㅋㅋ',890,467],['진짜 안 어울린다…',219,718],['근데 또 붙어있네',857,873],['헤어져 제발',285,991],['그래서 결혼은 언제라고?',727,1103]].map(([t,x,y],i)=>({t,x,y,r:i%2}))})
 let s=initial(),tab=0,idx=-1,pic=0,boxes=[],frames=[],drag,db,timer,toastTimer,past=[],future=[],cache=new Map()
 function toast(t){$('msg').textContent=t;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('msg').textContent='',2300)}
 function snap(){return {...s,fx:{...s.fx},stickers:s.stickers.map(q=>({...q})),list:s.list.map(o=>({...o})),pics:s.pics.map(o=>({...o}))}}
@@ -272,7 +299,7 @@ function photo(src){if(!cache.has(src)){let im=new Image;im.onload=()=>draw();im
 function draw(out=c){
 const fmt=currentFormat(),totalH=1080*fmt.h/fmt.w,ys=totalH/1200,bs=s.bs*fmt.font
 if(out===c)syncCanvas()
-let g=out.getContext('2d',{willReadFrequently:true}),k=out.width/1080;g.setTransform(k,0,0,k,0,0);g.clearRect(0,0,1080,totalH);if(!s.transparent){g.fillStyle=s.bg;g.fillRect(0,0,1080,totalH)}g.textAlign='center';g.textBaseline='middle';g.fillStyle=s.ink
+let g=out.getContext('2d',{willReadFrequently:true}),k=out.width/1080;g.setTransform(k,0,0,k,0,0);g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';g.clearRect(0,0,1080,totalH);if(!s.transparent){g.fillStyle=s.bg;g.fillRect(0,0,1080,totalH)}g.textAlign='center';g.textBaseline='middle';g.fillStyle=s.ink
 let spacing=0,hasSpacing='letterSpacing' in g
 function font(f,n,b=900,ls=-4.5){g.font=(f==1||f==2?400:b)+' '+n+'px '+fonts[f];spacing=n*ls/100;if(hasSpacing)g.letterSpacing=spacing+'px'}
 function measure(t){if(hasSpacing||!spacing)return g.measureText(t).width;let chars=Array.from(t);return Math.max(0,chars.reduce((w,ch)=>w+g.measureText(ch).width,0)+Math.max(0,chars.length-1)*spacing)}
@@ -282,7 +309,7 @@ frames=s.pics.map((p,i)=>{
 let w=s.w*fmt.photoW,h=Math.min(s.h*fmt.photoH,totalH-70),x=540+(i?s.gap*fmt.photoW/2:-s.gap*fmt.photoW/2-w),y=640*ys-h/2+(i?1:-1)*s.offset*ys/2,dx=0,dy=0
 if(fmt===canvasFormats.header)y=clamp(y,58,totalH-h-7)
 g.save();g.beginPath();g.rect(x,y,w,h);g.clip()
-if(p.src){let im=photo(p.src);if(im.naturalWidth){let scale=Math.max(w/im.naturalWidth,h/im.naturalHeight)*p.z/100,W=im.naturalWidth*scale,H=im.naturalHeight*scale;dx=(W-w)/2;dy=(H-h)/2;g.drawImage(im,x-dx+p.x*dx,y-dy+p.y*dy,W,H)}}
+if(p.src){let im=photo(p.src);if(im.naturalWidth){let rect=photoCrop(im,p,w,h);dx=rect.dx;dy=rect.dy;paintPhoto(g,im,p,i,x,y,w,h,k,out,rect)}}
 else if(out===c){let grad=g.createLinearGradient(x,y,x+w,y+h);grad.addColorStop(0,i?'#444c60':'#242835');grad.addColorStop(1,i?'#222632':'#474f61');g.fillStyle=grad;g.fillRect(x,y,w,h);g.fillStyle='#ffffff12';font(5,330*fmt.photoW);g.fillText(i?'B':'A',x+w/2,y+h/2,w*.94);g.fillStyle='#fff';font(0,46*fmt.photoW,400);g.fillText('＋',x+w/2,y+h/2-21*fmt.photoW);font(0,23*fmt.photoW,600);g.fillText('사진 추가',x+w/2,y+h/2+31*fmt.photoW)}
 g.restore();return {x,y:y/ys,w,h:h/ys,dx,dy:dy/ys}})
 font(s.bf,bs,650,s.bl)
@@ -395,23 +422,30 @@ function ui(){
 tabs.forEach((b,i)=>b.classList.toggle('active',tab===i));tabs[2].textContent='말풍선 '+s.list.length;tabs[5].textContent='스티커 '+s.stickers.length
 if(tab===3)return bulkUI();if(tab===4)return effectsUI();if(tab===5)return stickersUI();let p=s.pics[pic],o=s.list[idx]
 const row=(...v)=>'<div class="row">'+v.join('')+'</div>',sec=(name,...v)=>'<section><b>'+name+'</b>'+v.join('')+'</section>',btn=(id,t,a=false)=>'<button id="'+id+'" class="'+(a?'sel':'')+'">'+t+'</button>',field=(k,t,min,max,step=1)=>'<label>'+t+'<input type="range" data-k="'+k+'" min="'+min+'" max="'+max+'" step="'+step+'"><output></output></label>',color=k=>'<label class="color"><input aria-label="'+k+'" type="color" data-k="'+k+'"><input type="text" maxlength="7" value="'+s[k]+'"></label>',font=k=>'<select aria-label="글꼴" data-k="'+k+'">'+names.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join('')+'</select>'
+function photoQualityInfo(){
+ if(!p.src)return ''
+ const im=photo(p.src);if(!im.naturalWidth)return ''
+ const f=currentFormat(),e=exportDimensions(),w=s.w*f.photoW,h=Math.min(s.h*f.photoH,1080*f.h/f.w-70),crop=photoCrop(im,p,w,h),destW=Math.round(w*e.w/1080),destH=Math.round(h*e.w/1080),low=crop.sw<destW||crop.sh<destH
+ return '<small id="photoQuality">원본 '+im.naturalWidth+'×'+im.naturalHeight+' · 저장 영역 약 '+destW+'×'+destH+'px'+(low?' · 원본 크기보다 확대되어 선명도가 제한돼요.':'')+'</small>'
+}
 const palettes=['0c0e13 ffffff 197aff ffffff f1f2f6 11131a','fff2f6 a61f58 ff508f ffffff ffffff 59213c','efece2 26231f 252321 ffffff ffffef 201e18','c7e4ff 1038b5 164dff ffffff ffffff 102351','212020 e6ff57 e6ff57 141510 434342 ffffff','ffffff eb241e ef312e ffffff eeeeee 161616']
-if(tab===0)P.innerHTML=sec('캔버스 크기','<select id="canvasFormat" aria-label="캔버스 크기">'+Object.entries(canvasFormats).map(([key,f])=>'<option value="'+key+'">'+f.name+' · '+f.w+'×'+f.h+'</option>').join('')+'</select>','<label class="transparent-toggle"><input type="checkbox" id="transparentPoster"> 포스터 배경 투명</label>')+sec('컬러 프리셋',row(...palettes.map((v,i)=>'<button class="sw" aria-label="테마 '+(i+1)+'" style="background:linear-gradient(115deg,#'+v.split(' ')[0]+' 50%,#'+v.split(' ')[2]+' 50%)"></button>')),'<small>배경색 / 페어명 색상</small>',row(color('bg'),color('ink')))+sec('페어명','<input type="text" aria-label="페어명" data-k="title">',font('tf'),field('ts','글자 크기',40,155),field('tl','자간 (%)',-15,25,.5))+sec('말풍선 스타일',font('bf'),field('bs','글자 크기',18,58),field('bl','자간 (%)',-15,25,.5),'<small>왼쪽 말풍선 / 글자색</small>',row(color('fill2'),color('txt2')),'<small>오른쪽 말풍선 / 글자색</small>',row(color('fill'),color('txt')))+sec('작업 관리',btn('reset','처음으로 초기화'))
-if(tab===1)P.innerHTML=sec('사진 편집',row(btn('a','A · 왼쪽',!pic),btn('b','B · 오른쪽',pic)),row(btn('upload',p.src?'사진 교체':'＋ 사진 추가'),btn('remove','비우기')),field('z','확대 (%)',100,400),row(btn('center','위치 초기화'),btn('swap','A ↔ B 교환')),'<small>사진을 끌어 구도를 조절하세요. 빈 칸은 PNG에 표시되지 않아요.</small>')+sec('두 그림 칸',field('w','너비',150,420),field('h','높이',380,820),field('gap','간격',0,125),field('offset','높이 차이',-200,200))
-if(tab===2)P.innerHTML=sec('댓글 편집',row(btn('randomize','⤨ 랜덤 재배치'),'<button class="blue" id="add">＋ 추가</button>'),o?'<textarea rows="2" aria-label="댓글 내용" data-k="t"></textarea>'+row(btn('left','왼쪽 꼬리',!o.r),btn('right','오른쪽 꼬리',o.r))+row(btn('front','맨 앞으로'),btn('copy','복제'),btn('del','삭제')):'<small>포스터나 아래 목록에서 말풍선을 선택하세요.</small>')+sec('전체 댓글',...s.list.map((v,i)=>'<div class="entry"><button class="'+(idx===i?'sel':'')+'"><em>'+String(i+1).padStart(2,'0')+'</em><span></span></button></div>'))
+if(tab===0)P.innerHTML=sec('캔버스 크기','<select id="canvasFormat" aria-label="캔버스 크기">'+Object.entries(canvasFormats).map(([key,f])=>'<option value="'+key+'">'+f.name+' · '+f.w+'×'+f.h+'</option>').join('')+'</select>',s.format==='header'?'<label>헤더 저장 크기<select id="headerScale" aria-label="헤더 저장 크기"><option value="1">1500×500 · 표준</option><option value="2">3000×1000 · 2배 고화질</option><option value="3">4500×1500 · 3배 고화질</option></select></label>':'','<label class="transparent-toggle"><input type="checkbox" id="transparentPoster"> 포스터 배경 투명</label>')+sec('컬러 프리셋',row(...palettes.map((v,i)=>'<button class="sw" aria-label="테마 '+(i+1)+'" style="background:linear-gradient(115deg,#'+v.split(' ')[0]+' 50%,#'+v.split(' ')[2]+' 50%)"></button>')),'<small>배경색 / 페어명 색상</small>',row(color('bg'),color('ink')))+sec('페어명','<input type="text" aria-label="페어명" data-k="title">',font('tf'),field('ts','글자 크기',40,155),field('tl','자간 (%)',-15,25,.5))+sec('말풍선 스타일',font('bf'),field('bs','글자 크기',18,58),field('bl','자간 (%)',-15,25,.5),'<small>왼쪽 말풍선 / 글자색</small>',row(color('fill2'),color('txt2')),'<small>오른쪽 말풍선 / 글자색</small>',row(color('fill'),color('txt')))+sec('작업 관리',btn('reset','처음으로 초기화'))
+if(tab===1)P.innerHTML=sec('사진 편집',row(btn('a','A · 왼쪽',!pic),btn('b','B · 오른쪽',pic)),row(btn('upload',p.src?'사진 교체':'＋ 사진 추가'),btn('remove','비우기')),field('z','확대 (%)',100,400),photoQualityInfo(),row(btn('center','위치 초기화'),btn('swap','A ↔ B 교환')),'<small>사진을 끌어 구도를 조절하세요. 빈 칸은 PNG에 표시되지 않아요.</small>')+sec('두 그림 칸',field('w','너비',150,420),field('h','높이',380,820),field('gap','간격',0,125),field('offset','높이 차이',-200,200))
+if(tab===2)P.innerHTML=sec('댓글 편집',row(btn('randomize','⤨ 랜덤 재배치'),'<button class="blue" id="add">＋ 추가</button>'),'<button id="clearComments" class="danger" '+(!s.list.length?'disabled':'')+'>말풍선 전체 삭제</button>',o?'<textarea rows="2" aria-label="댓글 내용" data-k="t"></textarea>'+row(btn('left','왼쪽 꼬리',!o.r),btn('right','오른쪽 꼬리',o.r))+row(btn('front','맨 앞으로'),btn('copy','복제'),btn('del','삭제')):'<small>포스터나 아래 목록에서 말풍선을 선택하세요.</small>')+sec('전체 댓글',...s.list.map((v,i)=>'<div class="entry"><button class="'+(idx===i?'sel':'')+'"><em>'+String(i+1).padStart(2,'0')+'</em><span></span></button></div>'))
 P.querySelectorAll('.entry button').forEach((b,i)=>{b.lastChild.textContent=s.list[i].t;b.onclick=()=>{idx=i;openTab(2)}})
 P.querySelectorAll('[data-k]').forEach(e=>{
 let k=e.dataset.k,obj=k==='z'?p:k==='t'?o:s;e.value=obj[k];let range=e.type==='range',col=e.type==='color';if(range)e.nextSibling.value=e.value+(k==='tl'||k==='bl'?'%':'')
-let fresh=true;e.oninput=()=>{if(fresh)mark();fresh=false;obj[k]=typeof obj[k]==='number'?+e.value:e.value;if(range||col)e.nextSibling.value=e.value+(k==='tl'||k==='bl'?'%':'');if(k==='t')P.querySelectorAll('.entry span')[idx].textContent=e.value;change()};e.onchange=()=>fresh=true;e.onblur=()=>fresh=true
+let fresh=true;e.oninput=()=>{if(fresh)mark();fresh=false;obj[k]=typeof obj[k]==='number'?+e.value:e.value;if(range||col)e.nextSibling.value=e.value+(k==='tl'||k==='bl'?'%':'');if(k==='t')P.querySelectorAll('.entry span')[idx].textContent=e.value;if(tab===1&&$('photoQuality'))$('photoQuality').outerHTML=photoQualityInfo();change()};e.onchange=()=>fresh=true;e.onblur=()=>fresh=true
 if(col){let h=e.nextSibling;h.onchange=()=>{let v=h.value.replace(/^#/,'');if(/^[0-9a-f]{6}$/i.test(v)){mark();obj[k]=e.value='#'+v;change()}h.value=obj[k]}}
 })
 function edit(fn){mark();fn();ui();change()}
 P.querySelectorAll('.sw').forEach((b,i)=>b.onclick=()=>edit(()=>palettes[i].split(' ').forEach((v,j)=>s[['bg','ink','fill','txt','fill2','txt2'][j]]='#'+v)))
-if(!tab){$('transparentPoster').checked=!!s.transparent;$('transparentPoster').onchange=e=>{mark();s.transparent=e.target.checked;change()};$('canvasFormat').value=s.format||'original';$('canvasFormat').onchange=e=>{mark();s.format=e.target.value;syncCanvas();change()}}
+if(!tab){if($('headerScale')){$('headerScale').value=String(s.headerScale||1);$('headerScale').onchange=e=>{mark();s.headerScale=+e.target.value;change()}}$('transparentPoster').checked=!!s.transparent;$('transparentPoster').onchange=e=>{mark();s.transparent=e.target.checked;change()};$('canvasFormat').value=s.format||'original';$('canvasFormat').onchange=e=>{mark();s.format=e.target.value;syncCanvas();ui();change()}}
 if(!tab)$('reset').onclick=()=>{if(confirm('사진, 댓글, 스티커와 편집 설정을 모두 초기화할까요?'))edit(()=>{s=initial();idx=-1;stickerIndex=-1})}
 if(tab===1){$('a').onclick=()=>{pic=0;ui()};$('b').onclick=()=>{pic=1;ui()};$('upload').onclick=()=>$('file').click();$('remove').onclick=()=>edit(()=>s.pics[pic]=initial().pics[0]);$('center').onclick=()=>edit(()=>{p.x=p.y=0;p.z=100});$('swap').onclick=()=>edit(()=>s.pics.reverse())}
 if(tab===2){
 $('randomize').onclick=shuffleComments;
+$('clearComments').onclick=()=>{if(!s.list.length)return;mark();s.list=[];idx=-1;popStart=0;ui();change();toast('말풍선 전체 삭제 · ↶ 로 되돌리기')};
 function add(v){edit(()=>{idx=s.list.length;s.list.push(v)});$('panel').querySelector('textarea').select()}
 $('add').onclick=()=>add({t:'새 댓글',x:s.list.length%2?840:240,y:230+(s.list.length*137)%780,r:s.list.length%2})
 if(o){$('left').onclick=()=>edit(()=>o.r=0);$('right').onclick=()=>edit(()=>o.r=1);$('front').onclick=()=>edit(()=>{s.list.push(...s.list.splice(idx,1));idx=s.list.length-1});$('copy').onclick=()=>add({...o,y:o.y>1040?o.y-105:o.y+105});$('del').onclick=()=>edit(()=>{s.list.splice(idx,1);idx=-1})}}
@@ -438,6 +472,6 @@ if(d.sticker!==undefined){let q=s.stickers[d.sticker];q.x=clamp(d.X+a,0,1080);q.
 else{let p=s.pics[d.j];if(d.b.dx>0)p.x=clamp(d.X+a/d.b.dx,-1,1);if(d.b.dy>0)p.y=clamp(d.Y+b/d.b.dy,-1,1)}requestDragFrame()}
 c.onpointerup=e=>{if(!drag||drag.id!==e.pointerId)return;let {i,j,moved,sticker}=drag;stopDragFrame();drag=null;if(moved){clearTimeout(timer);timer=setTimeout(persist,300)}if(sticker!==undefined){stickerIndex=sticker;openTab(5)}else if(i>=0){idx=i;openTab(2)}else{pic=j;openTab(1);if(!moved&&!s.pics[j].src)$('file').click()}}
 c.onpointercancel=()=>{if(!drag)return;let moved=drag.moved;stopDragFrame();drag=null;if(moved)change();else draw()}
-$('save').onclick=async()=>{try{await Promise.all([...s.pics.filter(p=>p.src),...s.stickers].map(p=>photo(p.src).decode()));await document.fonts.ready;let out=document.createElement('canvas');const f=currentFormat();out.width=f.w;out.height=f.h;draw(out);let blob=await new Promise(ok=>out.toBlob(ok));let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=(s.title.trim()||'PairTalk')+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);toast('PNG · '+f.w+' × '+f.h)}catch{toast('저장 실패 · 사진을 다시 확인해 주세요')}}
+$('save').onclick=async()=>{try{await Promise.all([...s.pics.filter(p=>p.src),...s.stickers].map(p=>photo(p.src).decode()));await document.fonts.ready;let out=document.createElement('canvas');const f=exportDimensions();out.width=f.w;out.height=f.h;draw(out);let blob=await new Promise(ok=>out.toBlob(ok));let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=(s.title.trim()||'PairTalk')+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);toast('PNG · '+f.w+' × '+f.h)}catch{toast('저장 실패 · 사진을 다시 확인해 주세요')}}
 ui();draw();refreshFonts()
 </script></html>
