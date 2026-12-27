@@ -258,7 +258,7 @@ let stickerRedraw=0
 function queueStickerRedraw(){if(!stickerRedraw)stickerRedraw=requestAnimationFrame(()=>{stickerRedraw=0;change()})}
 function flushStickerRedraw(){if(stickerRedraw){cancelAnimationFrame(stickerRedraw);stickerRedraw=0;change()}}
 
-const initial=()=>({format:'original',transparent:false,stickersFx:true,stickers:[],fx:effectDefaults(),title:'HYERS × LEIYAS',bg:'#0c0e13',ink:'#ffffff',tf:0,ts:112,tl:-4.5,bf:0,bs:32,bl:-4.5,fill:'#197aff',txt:'#ffffff',fill2:'#f1f2f6',txt2:'#11131a',w:276,h:696,gap:30,offset:118,pics:[0,1].map(()=>({src:'',z:100,x:0,y:0})),list:[['둘이 왜 사귐?',198,342],['내 말이 ㅋㅋㅋ',890,467],['진짜 안 어울린다…',219,718],['근데 또 붙어있네',857,873],['헤어져 제발',285,991],['그래서 결혼은 언제라고?',727,1103]].map(([t,x,y],i)=>({t,x,y,r:i%2}))})
+const initial=()=>({format:'original',transparent:false,stickersFx:true,stickers:[],fx:effectDefaults(),title:'',bg:'#0c0e13',ink:'#ffffff',tf:0,ts:112,tl:-4.5,bf:0,bs:32,bl:-4.5,fill:'#197aff',txt:'#ffffff',fill2:'#f1f2f6',txt2:'#11131a',w:276,h:696,gap:30,offset:118,pics:[0,1].map(()=>({src:'',z:100,x:0,y:0})),list:[['둘이 왜 사귐?',198,342],['내 말이 ㅋㅋㅋ',890,467],['진짜 안 어울린다…',219,718],['근데 또 붙어있네',857,873],['헤어져 제발',285,991],['그래서 결혼은 언제라고?',727,1103]].map(([t,x,y],i)=>({t,x,y,r:i%2}))})
 let s=initial(),tab=0,idx=-1,pic=0,boxes=[],frames=[],drag,db,timer,toastTimer,past=[],future=[],cache=new Map()
 function toast(t){$('msg').textContent=t;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('msg').textContent='',2300)}
 function snap(){return {...s,fx:{...s.fx},stickers:s.stickers.map(q=>({...q})),list:s.list.map(o=>({...o})),pics:s.pics.map(o=>({...o}))}}
